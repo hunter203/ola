@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ola Parashtchak</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: repeating-linear-gradient(45deg, #ffe6e6 0, #ffe6e6 20px, #ffffff 20px, #ffffff 40px);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "K K K K K K K K K K";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      font-size: 8rem;
+      color: rgba(255, 0, 0, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    header {
+      background: red;
+      color: white;
+      padding: 4rem 1rem 6rem;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    header img.bg {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      max-width: 160px;
+      opacity: 0.15;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.5rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin: 0.2rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 2rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    h2 {
+      color: #4e54c8;
+      font-size: 1.8rem;
+      border-bottom: 2px solid #8f94fb;
+      padding-bottom: 0.3rem;
+      margin-bottom: 1rem;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.07);
+      padding: 1.5rem;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #f4f4f4;
+      font-size: 0.9rem;
+      color: #666;
+      position: relative;
+      z-index: 2;
+    }
+
+    a {
+      color: #4e54c8;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .animation-strip {
+      width: 100%;
+      overflow: hidden;
+      background: #f1f1f1;
+      padding: 1rem 0;
+      position: relative;
+      z-index: 2;
+    }
+
+    .animation-strip .vehicles {
+      display: flex;
+      animation: drive 40s linear infinite;
+      gap: 80px;
+      align-items: center;
+      justify-content: flex-start;
+    }
+
+    .animation-strip .vehicles span {
+  animation: drive 20s linear infinite;
+  padding: 0 2rem;
+}
+
+    @keyframes drive {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="/mnt/data/1753716775604.jpg" alt="CS and Fuelman Logos" class="bg" />
+    <h1>Ola Parashtchak</h1>
+    <p>Fuel Sales Representative @ Fuelman Petrol Services</p>
+    <p>Business Development @ CS Mechanical</p>
+    <p>Houston, Texas, United States</p>
+  </header>
+
+  <div class="animation-strip">
+  <div class="vehicles" style="font-size: 3rem;">
+    <span>🚛</span>
+    <span>⛽</span>
+    <span>🏪</span>
+    <span>🛑</span>
+    <span>🛢️</span>
+  </div>
+</div>
+  </div>
+
+  <div class="container">
+    <section>
+      <h2>About Me</h2>
+      <p>
+        I'm excited to share my role at <strong>Fuelman Petrol Services</strong>, where I help gas station owners grow by providing 
+        reliable fueling solutions. As a <strong>Fuel Sales Representative</strong> and <strong>Business Development Specialist</strong>, 
+        I focus on expanding our market reach while ensuring our clients receive top-tier service to keep their businesses thriving.
+        I thrive on combining business development with strategic marketing to deliver measurable results in a competitive industry.
+      </p>
+    </section>
+
+    <section>
+      <h2>Business Services</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Fuelman Petrol Services</h3>
+          <p>
+            <strong>Fuel Sales Representative</strong> (Jan 2022 – Present · 3 yrs 7 mos)<br />
+            5122 Mitchelldate St
+          </p>
+          <p>
+            Fuelman supports gas station owners with dependable fueling solutions and competitive pricing. My focus is on personalized
+            sales strategies and long-term client relationships that power sustainable growth and operational excellence.
+          </p>
+        </div>
+        <div class="card">
+          <h3>CS Mechanical</h3>
+          <p>
+            <strong>Business Development Specialist</strong> (Jul 2021 – Present · 4 yrs 1 mo)<br />
+            Business Development, Search Engine Optimization (SEO), and Client Strategy
+          </p>
+          <p>
+            At CS Mechanical, I lead business development initiatives that match mechanical service offerings with evolving market needs.
+            I work closely with partners and clients to build strong, service-focused engagements.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:example@email.com">example@email.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/ola-parashtchak" target="_blank">linkedin.com/in/ola-parashtchak</a></p>
+      <p>Location: Houston, Texas</p>
+    </section>
+  </div>
+
+  <footer>
+    &copy; 2025 Ola Parashtchak. All rights reserved.
+  </footer>
+
+</body>
+</html>
